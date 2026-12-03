@@ -16,9 +16,9 @@ const inquiryTypes = new Set([
 ]);
 
 const products = new Set([
-  "VendoraPOS",
-  "VendoraKiosk",
-  "VendoraLoyalty",
+  "SyncoraPOS",
+  "SyncoraKiosk",
+  "SyncoraLoyalty",
   "Multiple Products",
 ]);
 
@@ -266,7 +266,7 @@ export async function POST(request: NextRequest) {
   if (!result.success) {
     if (result.error === "NOT_CONFIGURED") {
       console.error(
-        "VendoraHQ contact SMTP is not configured."
+        "Syncora contact SMTP is not configured."
       );
 
       return jsonResponse(

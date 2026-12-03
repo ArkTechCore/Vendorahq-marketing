@@ -3,33 +3,33 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
 
-const siteUrl = "https://vendorahq.app";
+const siteUrl = "https://syncoranyc.com";
 
 export const metadata: Metadata = {
-  title: "About VendoraHQ | Why We’re Building Better Retail Software",
+  title: "About Syncora | Why We’re Building Better Retail Software",
   description:
-    "Discover why VendoraHQ exists: to simplify disconnected retail workflows with connected point-of-sale, self-service, and future loyalty software.",
+    "Discover why Syncora exists: to simplify disconnected retail workflows with connected point-of-sale, self-service, and future loyalty software.",
   alternates: { canonical: `${siteUrl}/about` },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "About VendoraHQ | Retail Technology & Founder",
+    title: "About Syncora | Retail Technology & Founder",
     description:
-      "Learn why VendoraHQ is building connected retail technology to reduce operational friction for store owners and teams.",
+      "Learn why Syncora is building connected retail technology to reduce operational friction for store owners and teams.",
     url: `${siteUrl}/about`,
-    siteName: "VendoraHQ",
+    siteName: "Syncora",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "About VendoraHQ | Founded by Yousuf Mohammed",
-    description: "Meet the founder and explore the VendoraHQ retail software ecosystem.",
+    title: "About Syncora | Founded by Yousuf Mohammed",
+    description: "Meet the founder and explore the Syncora retail software ecosystem.",
   },
 };
 
 const products = [
   {
     number: "01",
-    name: "VendoraPOS",
+    name: "SyncoraPOS",
     category: "POINT-OF-SALE",
     status: "Development & testing",
     description:
@@ -38,7 +38,7 @@ const products = [
   },
   {
     number: "02",
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     category: "SELF-SERVICE RETAIL",
     status: "Development & testing",
     description:
@@ -47,7 +47,7 @@ const products = [
   },
   {
     number: "03",
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     category: "CUSTOMER ENGAGEMENT",
     status: "Planned",
     description:
@@ -60,7 +60,7 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${siteUrl}/#organization`,
-  name: "VendoraHQ",
+  name: "Syncora",
   url: siteUrl,
   description:
     "An independent retail technology venture developing point-of-sale, self-service kiosk, and customer engagement software.",
@@ -77,8 +77,8 @@ const aboutPageSchema = {
   "@type": "AboutPage",
   "@id": `${siteUrl}/about#webpage`,
   url: `${siteUrl}/about`,
-  name: "About VendoraHQ",
-  description: "Discover why VendoraHQ is building connected retail technology to simplify fragmented store workflows, and meet its founder.",
+  name: "About Syncora",
+  description: "Discover why Syncora is building connected retail technology to simplify fragmented store workflows, and meet its founder.",
   about: { "@id": `${siteUrl}/#organization` },
   mainEntity: { "@id": `${siteUrl}/#organization` },
 };
@@ -110,7 +110,7 @@ export default function AboutPage() {
           <div className="relative max-w-5xl">
             <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-[#CDE7D7] bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#26845D]">
               <span className="h-2 w-2 rounded-full bg-[#26845D]" />
-              OUR STORY · ABOUT VENDORAHQ
+              OUR STORY · ABOUT SYNCORA
             </div>
             <h1 className="max-w-5xl text-5xl font-bold leading-[1.1] tracking-[-0.05em] md:text-7xl">
               Retail is already hard.
@@ -123,7 +123,7 @@ export default function AboutPage() {
               is technology that adds more work.
             </p>
             <p className="mt-5 max-w-3xl leading-8 text-[#65736B]">
-              That&apos;s why we&apos;re building VendoraHQ: a connected retail software ecosystem
+              That&apos;s why we&apos;re building Syncora: a connected retail software ecosystem
               designed around the realities of running a store, not just the features on a checklist.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
@@ -182,13 +182,13 @@ export default function AboutPage() {
 
         {/* WHY WE STARTED */}
         <section className="rounded-[36px] bg-[#153F2C] px-7 py-16 text-white md:px-14 md:py-20">
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#A9DDB9]">WHY VENDORAHQ EXISTS</p>
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#A9DDB9]">WHY SYNCORA EXISTS</p>
           <h2 className="mt-5 max-w-4xl text-3xl font-bold leading-tight tracking-tight md:text-5xl">
             What if retail technology worked together as naturally as the people running the store?
           </h2>
           <div className="mt-8 grid gap-8 text-base leading-9 text-[#D3E8DA] lg:grid-cols-2">
             <p>
-              VendoraHQ grew from firsthand exposure to the everyday realities of
+              Syncora grew from firsthand exposure to the everyday realities of
               retail operations. Our founder, <Link href="/founder" className="font-semibold text-white underline underline-offset-4 hover:text-[#A9DDB9]">Yousuf Mohammed</Link>,
               saw how customer service, store reporting, and operational tasks
               could become more difficult when processes didn&apos;t connect.
@@ -234,7 +234,7 @@ export default function AboutPage() {
             </div>
           </div>
           <p className="mt-8 max-w-3xl leading-8 text-[#65736B]">
-            VendoraHQ is in its product development and launch-preparation stage.
+            Syncora is in its product development and launch-preparation stage.
             We&apos;re focused on building, testing, and refining the software before
             making promises about what it can deliver in live stores.
           </p>
@@ -273,14 +273,14 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/5] bg-[#E8ECE8]">
                   <Image
                     src="/images/yousuf-mohammed.jpg"
-                    alt="Yousuf Mohammed, founder and lead software developer of VendoraHQ"
+                    alt="Yousuf Mohammed, founder and lead software developer of Syncora"
                     fill
                     sizes="(max-width: 1024px) 100vw, 420px"
                     className="object-cover object-top"
                   />
                 </div>
                 <div className="p-6 md:p-8">
-                  <p className="text-xs font-bold uppercase tracking-[0.17em] text-[#26845D]">FOUNDER OF VENDORAHQ</p>
+                  <p className="text-xs font-bold uppercase tracking-[0.17em] text-[#26845D]">FOUNDER OF SYNCORA</p>
                   <p className="mt-2 text-2xl font-bold">Yousuf Mohammed</p>
                   <p className="mt-1 text-sm text-[#65736B]">Founder & Lead Software Developer</p>
                 </div>
@@ -292,10 +292,10 @@ export default function AboutPage() {
               <h2 className="mt-5 text-4xl font-bold tracking-tight md:text-5xl">Yousuf Mohammed</h2>
               <p className="mt-4 text-xl font-medium text-[#30473A]">Founder & Lead Software Developer</p>
               <p className="mt-7 leading-9 text-[#65736B]">
-                Yousuf Mohammed founded VendoraHQ to develop software shaped by real retail operations. His experience in telecommunications retail informs his approach to store workflows, reporting, and customer-facing technology.
+                Yousuf Mohammed founded Syncora to develop software shaped by real retail operations. His experience in telecommunications retail informs his approach to store workflows, reporting, and customer-facing technology.
               </p>
               <p className="mt-5 leading-9 text-[#65736B]">
-                His technical work includes backend development, databases, multi-tenant SaaS architecture, application security, and product engineering. He leads the development of VendoraHQ&apos;s retail software ecosystem.
+                His technical work includes backend development, databases, multi-tenant SaaS architecture, application security, and product engineering. He leads the development of Syncora&apos;s retail software ecosystem.
               </p>
               <Link href="/founder" className="mt-9 inline-flex rounded-xl bg-[#26845D] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#206B4C]">
                 Read Yousuf&apos;s Founder Profile <span className="ml-2" aria-hidden="true">↗</span>
@@ -311,7 +311,7 @@ export default function AboutPage() {
             Practical software for the next generation of retail.
           </h2>
           <p className="mx-auto mt-7 max-w-2xl leading-9 text-[#C5DFCE]">
-            We are focused on continuing product development, strengthening reliability, and preparing VendoraHQ software for real-world use.
+            We are focused on continuing product development, strengthening reliability, and preparing Syncora software for real-world use.
           </p>
         </section>
 
@@ -322,18 +322,18 @@ export default function AboutPage() {
               <Eyebrow>CONNECT WITH US</Eyebrow>
               <h2 className="mt-5 text-3xl font-bold tracking-tight md:text-5xl">Let&apos;s talk retail technology.</h2>
               <p className="mt-5 max-w-2xl leading-8 text-[#65736B]">
-                Interested in VendoraHQ, our software products, or a potential collaboration? We&apos;d love to hear from you.
+                Interested in Syncora, our software products, or a potential collaboration? We&apos;d love to hear from you.
               </p>
             </div>
             <Link href="/contact" className="inline-flex shrink-0 rounded-xl bg-[#26845D] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#206B4C]">
-              Contact VendoraHQ <span className="ml-2" aria-hidden="true">↗</span>
+              Contact Syncora <span className="ml-2" aria-hidden="true">↗</span>
             </Link>
           </div>
         </section>
 
         <footer className="border-t border-[#E2EAE3] py-8">
           <div className="flex flex-col justify-between gap-3 text-sm text-[#87958B] md:flex-row">
-            <p>© {new Date().getFullYear()} VendoraHQ. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Syncora. All rights reserved.</p>
             <p>Founded by <Link href="/founder" className="underline underline-offset-4 hover:text-[#26845D]">Yousuf Mohammed</Link></p>
           </div>
         </footer>

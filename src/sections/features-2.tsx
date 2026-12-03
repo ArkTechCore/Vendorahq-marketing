@@ -20,7 +20,7 @@ const features = [
   {
     title: "Connected Retail Workflow",
     description:
-      "Extend the Vendora retail ecosystem with kiosk-based shopping and checkout experiences.",
+      "Extend the Syncora retail ecosystem with kiosk-based shopping and checkout experiences.",
     icon: ShoppingCart,
   },
 ];
@@ -32,7 +32,7 @@ export default function Features2() {
       className="mx-auto space-y-8 scroll-mt-24 text-center lg:space-y-10"
     >
       <SlideEffect>
-        <Badge number={2} text="VENDORA KIOSK" />
+        <Badge number={2} text="SYNCORA KIOSK" />
       </SlideEffect>
 
       <SlideEffect>
@@ -42,8 +42,8 @@ export default function Features2() {
       </SlideEffect>
 
       <SlideEffect className="mx-auto max-w-3xl text-sm lg:text-base">
-        VendoraKiosk brings self-service technology into the
-        modern retail environment, complementing the VendoraPOS
+        SyncoraKiosk brings self-service technology into the
+        modern retail environment, complementing the SyncoraPOS
         experience.
       </SlideEffect>
 

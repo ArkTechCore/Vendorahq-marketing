@@ -4,13 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
 
-const siteUrl = "https://vendorahq.app";
+const siteUrl = "https://syncoranyc.com";
 const resumeUrl = "/resumes/Yousuf_Mohammed_Founder_Resume.pdf";
 
 export const metadata: Metadata = {
   title: "Yousuf Mohammed | Founder Resume & Experience",
   description:
-    "Explore the professional resume of Yousuf Mohammed, founder and lead software developer of VendoraHQ. Experience in software architecture, retail technology, Django, SaaS, and product development.",
+    "Explore the professional resume of Yousuf Mohammed, founder and lead software developer of Syncora. Experience in software architecture, retail technology, Django, SaaS, and product development.",
   alternates: {
     canonical: `${siteUrl}/founder/resume`,
   },
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Yousuf Mohammed | Professional Resume",
     description:
-      "Founder of VendoraHQ, software architect, and full-stack developer building retail technology.",
+      "Founder of Syncora, software architect, and full-stack developer building retail technology.",
     url: `${siteUrl}/founder/resume`,
-    siteName: "VendoraHQ",
+    siteName: "Syncora",
     type: "profile",
   },
 };
@@ -71,7 +71,7 @@ const skills = [
 
 const products = [
   {
-    name: "VendoraPOS",
+    name: "SyncoraPOS",
     status: "Development & Testing",
     description:
       "Retail point-of-sale and store management software with checkout, inventory, sales reporting, employee operations, and merchant administration workflows.",
@@ -82,7 +82,7 @@ const products = [
     ],
   },
   {
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     status: "Development & Testing",
     description:
       "Self-service retail application designed to complement merchant checkout operations.",
@@ -93,13 +93,13 @@ const products = [
     ],
   },
   {
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     status: "Planned",
     description:
       "A planned customer rewards and engagement application intended to connect merchants and customers.",
     highlights: [
       "Defined the initial product concept and intended customer experience.",
-      "Envisioned rewards management and integration with VendoraHQ products.",
+      "Envisioned rewards management and integration with Syncora products.",
     ],
   },
 ];
@@ -140,11 +140,11 @@ const personSchema = {
   image: `${siteUrl}/images/yousuf-mohammed.jpg`,
   jobTitle: "Founder and Lead Software Developer",
   description:
-    "Founder and lead software developer of VendoraHQ, working on retail software, backend engineering, multi-tenant SaaS architecture, and product development.",
+    "Founder and lead software developer of Syncora, working on retail software, backend engineering, multi-tenant SaaS architecture, and product development.",
   worksFor: {
     "@type": "Organization",
     "@id": `${siteUrl}/#organization`,
-    name: "VendoraHQ",
+    name: "Syncora",
   },
   knowsAbout: [
     "Software Engineering",
@@ -213,7 +213,7 @@ export default function FounderResumePage() {
 
             <p className="mt-7 max-w-2xl leading-8 text-[#65736B]">
               Technology entrepreneur and full-stack software developer
-              leading VendoraHQ, an independent retail technology venture
+              leading Syncora, an independent retail technology venture
               developing connected software for modern retail businesses.
               My work spans product architecture, backend engineering,
               database design, application security, and retail operations.
@@ -240,7 +240,7 @@ export default function FounderResumePage() {
           <div className="relative mx-auto aspect-[4/5] w-full max-w-[260px] overflow-hidden rounded-[28px] border border-[#DDE9DF] bg-[#E7EEE8] shadow-xl">
             <Image
               src="/images/yousuf-mohammed.jpg"
-              alt="Yousuf Mohammed, founder of VendoraHQ"
+              alt="Yousuf Mohammed, founder of Syncora"
               fill
               priority
               sizes="260px"
@@ -257,7 +257,7 @@ export default function FounderResumePage() {
           />
 
           <p className="max-w-4xl text-base leading-9 text-[#65736B]">
-            I founded VendoraHQ to develop practical software that addresses
+            I founded Syncora to develop practical software that addresses
             real challenges in retail operations. My engineering focus
             includes multi-tenant SaaS platforms, Django and REST APIs,
             relational databases, authorization, auditability, payment
@@ -284,7 +284,7 @@ export default function FounderResumePage() {
             </h3>
 
             <p className="mt-2 font-semibold text-[#26845D]">
-              VendoraHQ
+              Syncora
             </p>
 
             <p className="mt-2 text-sm text-[#87958B]">
@@ -293,9 +293,9 @@ export default function FounderResumePage() {
 
             <ul className="mt-7 list-disc space-y-3 pl-5 leading-8 text-[#65736B]">
               <li>
-                Founded VendoraHQ and defined a connected product
-                ecosystem spanning VendoraPOS, VendoraKiosk,
-                and planned VendoraLoyalty.
+                Founded Syncora and defined a connected product
+                ecosystem spanning SyncoraPOS, SyncoraKiosk,
+                and planned SyncoraLoyalty.
               </li>
               <li>
                 Established product requirements from retail checkout,
@@ -325,7 +325,7 @@ export default function FounderResumePage() {
         <section className="border-t border-[#E2EAE3] py-16">
           <SectionTitle
             eyebrow="PRODUCT DEVELOPMENT"
-            title="VendoraHQ Product Ecosystem"
+            title="Syncora Product Ecosystem"
           />
 
           <div className="grid gap-6 md:grid-cols-3">
@@ -402,7 +402,7 @@ export default function FounderResumePage() {
             transactions. Gained firsthand experience in sales
             reporting, store procedures, customer service, and
             fragmented operational workflows. These experiences
-            helped inform the product direction of VendoraHQ.
+            helped inform the product direction of Syncora.
           </p>
         </section>
 
@@ -492,7 +492,7 @@ export default function FounderResumePage() {
           </h2>
 
           <p className="mt-5 max-w-2xl leading-8 text-[#D3E8DA]">
-            Explore VendoraHQ, my software projects, or connect
+            Explore Syncora, my software projects, or connect
             to discuss technology and collaboration.
           </p>
 
@@ -517,13 +517,13 @@ export default function FounderResumePage() {
               href="/"
               className="rounded-xl border border-white/30 px-6 py-3 font-semibold text-white"
             >
-              VendoraHQ
+              Syncora
             </Link>
           </div>
         </section>
 
         <footer className="border-t border-[#E2EAE3] py-8 text-sm text-[#87958B]">
-          © {new Date().getFullYear()} VendoraHQ.
+          © {new Date().getFullYear()} Syncora.
           All rights reserved.
         </footer>
       </div>

@@ -21,19 +21,19 @@ import Link from "next/link";
 
 const products = [
   {
-    name: "VendoraPOS",
+    name: "SyncoraPOS",
     description: "Retail point of sale",
     icon: Monitor,
     href: "/products/pos",
   },
   {
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     description: "Self-ordering & kitchen",
     icon: ShoppingBag,
     href: "/products/kiosk",
   },
   {
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     description: "Coming soon",
     icon: Gift,
     href: "/products/loyalty",
@@ -66,7 +66,7 @@ export default function Hero() {
           className="inline-flex items-center gap-2 rounded-full border border-[#6ECE9D]/40 bg-[#6ECE9D]/10 px-4 py-2 text-xs font-medium text-[#26845D] sm:text-sm"
         >
           <CheckCircle2 size={16} />
-          Introducing the VendoraHQ Ecosystem
+          Introducing the Syncora Ecosystem
         </SlideEffect>
 
         <h1 className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-black md:text-6xl lg:text-7xl">
@@ -80,8 +80,8 @@ export default function Hero() {
           className="mx-auto max-w-3xl px-4 text-sm leading-relaxed text-[#707070] sm:text-base lg:text-lg"
         >
           Discover a connected retail ecosystem featuring
-          VendoraPOS, VendoraKiosk, and the upcoming
-          VendoraLoyalty experience. Explore tools designed
+          SyncoraPOS, SyncoraKiosk, and the upcoming
+          SyncoraLoyalty experience. Explore tools designed
           for checkout, store management, self-ordering,
           and business operations.
         </SlideEffect>
@@ -159,11 +159,11 @@ export default function Hero() {
             <div className="relative z-10 mb-5 flex flex-wrap items-center justify-between gap-3 text-left">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#26845D]">
-                  Inside VendoraHQ
+                  Inside Syncora
                 </p>
 
                 <h2 className="mt-1 text-lg font-semibold text-black md:text-2xl">
-                  A Closer Look at VendoraPOS
+                  A Closer Look at SyncoraPOS
                 </h2>
               </div>
 
@@ -191,7 +191,7 @@ export default function Hero() {
                 <div className="relative aspect-[16/10] w-full bg-white">
                   <Image
                     src="/images/products/pos/platform-dashboard.png"
-                    alt="VendoraPOS platform command center dashboard"
+                    alt="SyncoraPOS platform command center dashboard"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 650px"
@@ -214,7 +214,7 @@ export default function Hero() {
                   <div className="relative aspect-[16/8] w-full bg-white">
                     <Image
                       src="/images/products/pos/analytics.png"
-                      alt="VendoraPOS analytics interface"
+                      alt="SyncoraPOS analytics interface"
                       fill
                       sizes="(max-width: 1024px) 50vw, 350px"
                       className="object-contain"
@@ -235,7 +235,7 @@ export default function Hero() {
                   <div className="relative aspect-[16/8] w-full bg-white">
                     <Image
                       src="/images/products/pos/feature-control.png"
-                      alt="VendoraPOS feature control interface"
+                      alt="SyncoraPOS feature control interface"
                       fill
                       sizes="(max-width: 1024px) 50vw, 350px"
                       className="object-contain"
@@ -263,7 +263,7 @@ export default function Hero() {
           </div>
 
           <p className="mt-3 text-center text-xs text-[#707070]">
-            Actual VendoraPOS administration interface.
+            Actual SyncoraPOS administration interface.
             Screenshots may contain demonstration data.
           </p>
 

@@ -17,7 +17,7 @@ export default function CTA() {
         className="mx-auto flex flex-col items-center justify-center space-y-8 rounded-2xl bg-secondary p-8 text-center md:p-16"
       >
         <div className="inline-flex rounded-full bg-primary/20 px-4 py-2 text-sm font-medium text-black">
-          Connect With VendoraHQ
+          Connect With Syncora
         </div>
 
         <h2 className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-3xl font-medium text-transparent md:text-5xl lg:text-header">
@@ -25,9 +25,9 @@ export default function CTA() {
         </h2>
 
         <p className="mx-auto max-w-2xl text-sm leading-relaxed lg:text-base">
-          Interested in VendoraPOS, VendoraKiosk, or our
+          Interested in SyncoraPOS, SyncoraKiosk, or our
           upcoming products? Tell us about your business
-          and explore how VendoraHQ could support your
+          and explore how Syncora could support your
           operations.
         </p>
 

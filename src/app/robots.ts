@@ -1,4 +1,4 @@
-﻿import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/api/",
     },
-    sitemap: "https://vendorahq.app/sitemap.xml",
-    host: "https://vendorahq.app",
+    sitemap: "https://syncoranyc.com/sitemap.xml",
+    host: "https://syncoranyc.com",
   };
 }

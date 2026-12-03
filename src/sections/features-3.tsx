@@ -20,7 +20,7 @@ const features = [
   {
     title: "Dedicated Mobile App",
     description:
-      "An upcoming customer-facing application for interacting with participating Vendora merchants.",
+      "An upcoming customer-facing application for interacting with participating Syncora merchants.",
     icon: Smartphone,
   },
   {
@@ -43,12 +43,12 @@ export default function Features3() {
 
       <SlideEffect>
         <h2 className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-3xl font-medium text-transparent md:text-5xl lg:text-header">
-          Introducing VendoraLoyalty
+          Introducing SyncoraLoyalty
         </h2>
       </SlideEffect>
 
       <SlideEffect className="mx-auto max-w-3xl text-sm lg:text-base">
-        The next step in the VendoraHQ ecosystem:
+        The next step in the Syncora ecosystem:
         a dedicated customer loyalty experience designed
         to connect retailers and their customers.
       </SlideEffect>

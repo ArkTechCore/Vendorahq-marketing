@@ -147,7 +147,7 @@ export default function Navbar() {
               </Link>
 
               <p className="text-center text-xs text-[#707070]">
-                Questions about VendoraHQ?
+                Questions about Syncora?
                 Visit our contact page to share
                 your requirements.
               </p>

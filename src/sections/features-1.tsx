@@ -48,12 +48,12 @@ export default function Features1() {
       className="mx-auto space-y-8 scroll-mt-24 text-center lg:space-y-10"
     >
       <SlideEffect>
-        <Badge number={1} text="VENDORA POS" />
+        <Badge number={1} text="SYNCORA POS" />
       </SlideEffect>
 
       <SlideEffect>
         <h2 className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-3xl font-medium text-transparent md:text-5xl lg:text-header">
-          Meet VendoraPOS
+          Meet SyncoraPOS
         </h2>
       </SlideEffect>
 
@@ -102,7 +102,7 @@ export default function Features1() {
           href="#contact"
           className="inline-flex items-center gap-2 font-medium text-black hover:opacity-70"
         >
-          Learn more about VendoraPOS
+          Learn more about SyncoraPOS
           <ArrowRight size={18} />
         </Link>
       </SlideEffect>

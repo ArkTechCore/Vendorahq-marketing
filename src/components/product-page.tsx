@@ -148,21 +148,21 @@ const posFeatures: Feature[] = [
 const screenshots = [
   {
     src: "/images/products/pos/platform-dashboard.png",
-    alt: "VendoraPOS platform command center dashboard",
+    alt: "SyncoraPOS platform command center dashboard",
     title: "Platform Command Center",
     description:
       "An overview of merchants, stores, sales activity, and operational metrics.",
   },
   {
     src: "/images/products/pos/analytics.png",
-    alt: "VendoraPOS analytics dashboard",
+    alt: "SyncoraPOS analytics dashboard",
     title: "Business Analytics",
     description:
       "Explore customer, store distribution, and inventory information.",
   },
   {
     src: "/images/products/pos/feature-control.png",
-    alt: "VendoraPOS feature management dashboard",
+    alt: "SyncoraPOS feature management dashboard",
     title: "Feature Control",
     description:
       "Centralized visibility into configured and available platform modules.",
@@ -231,13 +231,13 @@ function POSPage() {
             className="inline-flex items-center gap-2 text-sm text-black transition-opacity hover:opacity-60"
           >
             <ArrowLeft size={16} />
-            All Vendora Products
+            All Syncora Products
           </Link>
         </SlideEffect>
 
         <SlideEffect>
           <span className="inline-flex rounded-full border border-[#6ECE9D]/40 bg-[#6ECE9D]/15 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#26845D]">
-            VendoraPOS · Retail Management Platform
+            SyncoraPOS · Retail Management Platform
           </span>
         </SlideEffect>
 
@@ -250,7 +250,7 @@ function POSPage() {
         </SlideEffect>
 
         <SlideEffect className="mx-auto max-w-3xl text-sm leading-relaxed text-[#707070] md:text-lg">
-          VendoraPOS brings retail checkout, inventory, employee
+          SyncoraPOS brings retail checkout, inventory, employee
           controls, reporting, and store operations into one
           connected platform, designed for businesses that want
           more control over their day-to-day operations.
@@ -281,7 +281,7 @@ function POSPage() {
                   Real Platform Interface
                 </p>
                 <h2 className="mt-1 text-lg font-semibold text-black">
-                  VendoraPOS Command Center
+                  SyncoraPOS Command Center
                 </h2>
               </div>
 
@@ -293,7 +293,7 @@ function POSPage() {
             <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-black/10 bg-white">
               <Image
                 src="/images/products/pos/platform-dashboard.png"
-                alt="VendoraPOS platform command center interface"
+                alt="SyncoraPOS platform command center interface"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, 1024px"
@@ -340,7 +340,7 @@ function POSPage() {
 
       <section className="space-y-10">
         <SectionHeading
-          eyebrow="The VendoraPOS Platform"
+          eyebrow="The SyncoraPOS Platform"
           title="Everything Behind Your Retail Operations"
           description="Explore the operational tools and management capabilities designed around the needs of independent retailers and growing store networks."
         />
@@ -358,7 +358,7 @@ function POSPage() {
         <SectionHeading
           eyebrow="Security & Governance"
           title="Control Where It Matters"
-          description="VendoraPOS is designed with merchant boundaries, controlled administrative access, and traceable operations in mind."
+          description="SyncoraPOS is designed with merchant boundaries, controlled administrative access, and traceable operations in mind."
         />
 
         <div className="grid gap-5 md:grid-cols-3">
@@ -479,7 +479,7 @@ function POSPage() {
           </h2>
 
           <p className="mx-auto max-w-xl text-sm leading-relaxed text-white/70">
-            Explore VendoraPOS capabilities, deployment
+            Explore SyncoraPOS capabilities, deployment
             requirements, hardware options, and the right
             configuration for your business.
           </p>
@@ -488,7 +488,7 @@ function POSPage() {
             href="/#contact"
             className="inline-flex items-center gap-2 rounded-xl bg-[#6ECE9D] px-6 py-3 font-semibold text-black transition-opacity hover:opacity-85"
           >
-            Explore VendoraHQ
+            Explore Syncora
             <ArrowRight size={18} />
           </Link>
         </section>
@@ -499,11 +499,11 @@ function POSPage() {
 
 const otherProducts = {
   kiosk: {
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     eyebrow: "SELF-ORDERING & KITCHEN TECHNOLOGY",
     headline: "Better Ordering. Connected Kitchens.",
     description:
-      "VendoraKiosk is designed for customer self-ordering, digital menus, kitchen display workflows, and compatible POS integrations.",
+      "SyncoraKiosk is designed for customer self-ordering, digital menus, kitchen display workflows, and compatible POS integrations.",
     icon: UtensilsCrossed,
     features: [
       {
@@ -533,7 +533,7 @@ const otherProducts = {
     ],
   },
   loyalty: {
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     eyebrow: "COMING SOON",
     headline: "Make Every Customer Connection Count.",
     description:
@@ -579,7 +579,7 @@ function OtherProductPage({
             className="inline-flex items-center gap-2 text-sm text-black hover:opacity-60"
           >
             <ArrowLeft size={16} />
-            All Vendora Products
+            All Syncora Products
           </Link>
         </SlideEffect>
 
@@ -638,7 +638,7 @@ function OtherProductPage({
       <SlideEffect>
         <div className="rounded-3xl bg-[#F8F5ED] p-8 text-center md:p-12">
           <h2 className="text-2xl font-semibold text-black md:text-3xl">
-            Discover the VendoraHQ Ecosystem
+            Discover the Syncora Ecosystem
           </h2>
 
           <p className="mx-auto mt-3 max-w-xl text-sm text-[#707070]">

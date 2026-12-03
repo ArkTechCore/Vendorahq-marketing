@@ -28,7 +28,7 @@ const principles = [
   {
     title: "Connected Products",
     description:
-      "VendoraPOS, VendoraKiosk, and our planned loyalty experience form a growing retail technology ecosystem.",
+      "SyncoraPOS, SyncoraKiosk, and our planned loyalty experience form a growing retail technology ecosystem.",
     icon: Layers3,
   },
   {
@@ -42,11 +42,11 @@ const principles = [
 export default function Testimonials() {
   return (
     <section
-      id="why-vendora"
+      id="why-syncora"
       className="mx-auto space-y-8 scroll-mt-24 text-center lg:space-y-10"
     >
       <SlideEffect>
-        <Badge number={5} text="WHY VENDORA" />
+        <Badge number={5} text="WHY SYNCORA" />
       </SlideEffect>
 
       <TextRevealEffect className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-3xl font-medium text-transparent md:text-5xl lg:text-header">
@@ -54,7 +54,7 @@ export default function Testimonials() {
       </TextRevealEffect>
 
       <SlideEffect className="mx-auto max-w-3xl text-sm leading-relaxed lg:text-base">
-        VendoraHQ is focused on building modern, practical
+        Syncora is focused on building modern, practical
         software for retailers and the people they serve.
       </SlideEffect>
 

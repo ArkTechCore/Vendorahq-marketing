@@ -4,12 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
 
-const siteUrl = "https://vendorahq.app";
+const siteUrl = "https://syncoranyc.com";
 
 export const metadata: Metadata = {
-  title: "Yousuf Mohammed | Founder & Lead Developer of VendoraHQ",
+  title: "Yousuf Mohammed | Founder & Lead Developer of Syncora",
   description:
-    "Meet Yousuf Mohammed, founder, software architect, and lead developer of VendoraHQ. Explore his work on VendoraPOS, VendoraKiosk, retail SaaS architecture, and software engineering.",
+    "Meet Yousuf Mohammed, founder, software architect, and lead developer of Syncora. Explore his work on SyncoraPOS, SyncoraKiosk, retail SaaS architecture, and software engineering.",
   alternates: {
     canonical: "/founder",
   },
@@ -18,27 +18,27 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Yousuf Mohammed | Founder of VendoraHQ",
+    title: "Yousuf Mohammed | Founder of Syncora",
     description:
-      "The founder and software developer building VendoraHQ's retail technology ecosystem, including VendoraPOS and VendoraKiosk.",
+      "The founder and software developer building Syncora's retail technology ecosystem, including SyncoraPOS and SyncoraKiosk.",
     url: `${siteUrl}/founder`,
     type: "profile",
-    siteName: "VendoraHQ",
+    siteName: "Syncora",
     images: [
       {
         url: `${siteUrl}/images/yousuf-mohammed.jpg`,
         width: 1050,
         height: 1440,
-        alt: "Yousuf Mohammed, Founder of VendoraHQ",
+        alt: "Yousuf Mohammed, Founder of Syncora",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     images: [`${siteUrl}/images/yousuf-mohammed.jpg`],
-    title: "Yousuf Mohammed | Founder of VendoraHQ",
+    title: "Yousuf Mohammed | Founder of Syncora",
     description:
-      "Software developer, technology entrepreneur, and founder of VendoraHQ.",
+      "Software developer, technology entrepreneur, and founder of Syncora.",
   },
 };
 
@@ -51,17 +51,17 @@ const personSchema = {
   url: `${siteUrl}/founder`,
   jobTitle: "Founder and Lead Software Developer",
   description:
-    "Yousuf Mohammed is the founder and lead software developer of VendoraHQ, an independent retail technology venture developing point-of-sale, self-service kiosk, and related business software.",
+    "Yousuf Mohammed is the founder and lead software developer of Syncora, an independent retail technology venture developing point-of-sale, self-service kiosk, and related business software.",
   worksFor: {
     "@type": "Organization",
     "@id": `${siteUrl}/#organization`,
-    name: "VendoraHQ",
+    name: "Syncora",
     url: siteUrl,
   },
   founder: {
     "@type": "Organization",
     "@id": `${siteUrl}/#organization`,
-    name: "VendoraHQ",
+    name: "Syncora",
   },
   knowsAbout: [
     "Software Engineering",
@@ -83,7 +83,7 @@ const personSchema = {
 const products = [
   {
     number: "01",
-    name: "VendoraPOS",
+    name: "SyncoraPOS",
     category: "POINT-OF-SALE SOFTWARE",
     status: "DEVELOPMENT & TESTING",
     description:
@@ -100,7 +100,7 @@ const products = [
   },
   {
     number: "02",
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     category: "SELF-SERVICE RETAIL",
     status: "DEVELOPMENT & TESTING",
     description:
@@ -115,7 +115,7 @@ const products = [
   },
   {
     number: "03",
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     category: "CUSTOMER ENGAGEMENT",
     status: "PLANNED",
     description:
@@ -269,7 +269,7 @@ export default function FounderPage() {
             <div>
               <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-[#CDE7D7] bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#26845D]">
                 <span className="h-2 w-2 rounded-full bg-[#26845D]" />
-                Founder of VendoraHQ
+                Founder of Syncora
               </div>
 
               <h1 className="max-w-4xl text-5xl font-bold leading-[1.08] tracking-[-0.055em] md:text-7xl lg:text-[82px]">
@@ -288,7 +288,7 @@ export default function FounderPage() {
 
               <p className="mt-7 max-w-2xl text-base leading-8 text-[#65736B]">
                 I&apos;m the founder and lead software developer
-                of VendoraHQ, an independent retail technology
+                of Syncora, an independent retail technology
                 venture focused on developing software that
                 makes business operations simpler, more
                 connected, and more efficient.
@@ -328,7 +328,7 @@ export default function FounderPage() {
                 <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#E8ECE8]">
                   <Image
                     src="/images/yousuf-mohammed.jpg"
-                    alt="Yousuf Mohammed, Founder and Lead Software Developer of VendoraHQ"
+                    alt="Yousuf Mohammed, Founder and Lead Software Developer of Syncora"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 420px"
@@ -338,7 +338,7 @@ export default function FounderPage() {
 
                 <div className="p-7 md:p-9">
                   <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#26845D]">
-                    FOUNDER OF VENDORAHQ
+                    FOUNDER OF SYNCORA
                   </p>
                   <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#14241D]">
                     Yousuf Mohammed
@@ -353,7 +353,7 @@ export default function FounderPage() {
                         Venture
                       </p>
                       <p className="mt-2 font-semibold text-[#14241D]">
-                        VendoraHQ
+                        Syncora
                       </p>
                     </div>
                     <div>
@@ -405,7 +405,7 @@ export default function FounderPage() {
                 easier to manage.
               </p>
               <p>
-                That perspective helped shape VendoraHQ:
+                That perspective helped shape Syncora:
                 a technology venture focused on building
                 practical software for retail businesses.
               </p>
@@ -421,18 +421,18 @@ export default function FounderPage() {
           </div>
         </section>
 
-        {/* VENDORAHQ */}
+        {/* SYNCORA */}
         <section className="rounded-[36px] bg-[#153F2C] px-7 py-16 text-white md:px-14 md:py-20">
           <SectionLabel>MY STARTUP</SectionLabel>
 
           <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
             <div>
               <h2 className="text-4xl font-bold tracking-tight md:text-6xl">
-                VendoraHQ
+                Syncora
               </h2>
 
               <p className="mt-7 max-w-2xl text-lg leading-9 text-[#D3E8DA]">
-                VendoraHQ is an independent retail software
+                Syncora is an independent retail software
                 venture developing a connected ecosystem of
                 business technology products.
               </p>
@@ -448,7 +448,7 @@ export default function FounderPage() {
                 href="/about"
                 className="mt-9 inline-flex rounded-xl bg-white px-6 py-3 font-semibold text-[#153F2C] transition hover:bg-[#E5F4E9]"
               >
-                Discover VendoraHQ
+                Discover Syncora
               </Link>
             </div>
 
@@ -599,11 +599,11 @@ export default function FounderPage() {
 
         {/* OTHER PROJECTS */}
         <section className="py-28">
-          <SectionLabel>BEYOND VENDORAHQ</SectionLabel>
+          <SectionLabel>BEYOND SYNCORA</SectionLabel>
 
           <SectionHeading
             title="Exploring more than retail."
-            description="Alongside VendoraHQ, I explore other software domains through independent development projects and technical experimentation."
+            description="Alongside Syncora, I explore other software domains through independent development projects and technical experimentation."
           />
 
           <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -698,7 +698,7 @@ export default function FounderPage() {
           <p className="mx-auto mt-8 max-w-2xl text-base leading-9 text-[#C5DFCE]">
             My goal is to continue developing reliable,
             secure, and practical software products,
-            bringing VendoraHQ from product development
+            bringing Syncora from product development
             into real-world retail environments.
           </p>
         </section>
@@ -714,7 +714,7 @@ export default function FounderPage() {
               </h2>
 
               <p className="mt-6 max-w-xl leading-8 text-[#65736B]">
-                Interested in VendoraHQ, software engineering,
+                Interested in Syncora, software engineering,
                 retail technology, or potential collaboration?
                 Explore my work or get in touch.
               </p>
@@ -726,7 +726,7 @@ export default function FounderPage() {
                 href="/contact"
                 className="rounded-xl bg-[#26845D] px-7 py-4 text-sm font-semibold text-white hover:bg-[#206B4C]"
               >
-                Contact VendoraHQ
+                Contact Syncora
               </Link>
 
               <a
@@ -751,7 +751,7 @@ export default function FounderPage() {
         <footer className="border-t border-[#E2EAE3] py-8">
           <div className="flex flex-col justify-between gap-4 text-sm text-[#87958B] md:flex-row">
             <p>
-              © {new Date().getFullYear()} VendoraHQ.
+              © {new Date().getFullYear()} Syncora.
               All rights reserved.
             </p>
 

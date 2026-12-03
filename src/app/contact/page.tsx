@@ -46,7 +46,7 @@ const initialForm: FormData = {
   email: "",
   company: "",
   phone: "",
-  product: "VendoraPOS",
+  product: "SyncoraPOS",
   storeCount: "1",
   message: "",
   consent: false,
@@ -77,9 +77,9 @@ const inquiryOptions = [
 ];
 
 const validProducts = [
-  "VendoraPOS",
-  "VendoraKiosk",
-  "VendoraLoyalty",
+  "SyncoraPOS",
+  "SyncoraKiosk",
+  "SyncoraLoyalty",
   "Multiple Products",
 ];
 
@@ -112,12 +112,12 @@ export default function ContactPage() {
     ];
 
     const allowedPlans: Record<string, string[]> = {
-      VendoraPOS: [
+      SyncoraPOS: [
         "Essential",
         "Professional",
         "Enterprise",
       ],
-      VendoraKiosk: [
+      SyncoraKiosk: [
         "Ordering",
         "Ordering + Kitchen",
         "Enterprise",
@@ -230,14 +230,14 @@ export default function ContactPage() {
               className="inline-flex items-center gap-2 text-sm text-[#707070] transition-colors hover:text-black"
             >
               <ArrowLeft size={16} />
-              Back to VendoraHQ
+              Back to Syncora
             </Link>
           </SlideEffect>
 
           <SlideEffect>
             <span className="inline-flex items-center gap-2 rounded-full border border-[#6ECE9D]/40 bg-[#6ECE9D]/15 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#26845D]">
               <Mail size={15} />
-              Connect With VendoraHQ
+              Connect With Syncora
             </span>
           </SlideEffect>
 
@@ -250,8 +250,8 @@ export default function ContactPage() {
           </SlideEffect>
 
           <SlideEffect className="mx-auto max-w-2xl text-sm leading-relaxed text-[#707070] md:text-lg">
-            Interested in VendoraPOS, VendoraKiosk, or
-            upcoming VendoraHQ products? Tell us about
+            Interested in SyncoraPOS, SyncoraKiosk, or
+            upcoming Syncora products? Tell us about
             your business and what you are looking for.
           </SlideEffect>
         </section>
@@ -313,7 +313,7 @@ export default function ContactPage() {
 
                 <p className="text-sm text-[#707070]">
                   Fill out the details below to send
-                  your inquiry to VendoraHQ.
+                  your inquiry to Syncora.
                 </p>
               </div>
 
@@ -442,14 +442,14 @@ export default function ContactPage() {
                         updateField("product", event.target.value)
                       }
                     >
-                      <option value="VendoraPOS">
-                        VendoraPOS
+                      <option value="SyncoraPOS">
+                        SyncoraPOS
                       </option>
-                      <option value="VendoraKiosk">
-                        VendoraKiosk
+                      <option value="SyncoraKiosk">
+                        SyncoraKiosk
                       </option>
-                      <option value="VendoraLoyalty">
-                        VendoraLoyalty
+                      <option value="SyncoraLoyalty">
+                        SyncoraLoyalty
                       </option>
                       <option value="Multiple Products">
                         Multiple Products
@@ -541,7 +541,7 @@ export default function ContactPage() {
                     className="mt-1 h-4 w-4 accent-[#26845D]"
                   />
                   <span>
-                    I agree to be contacted by VendoraHQ
+                    I agree to be contacted by Syncora
                     regarding this inquiry. I understand
                     that submitting an inquiry does not
                     guarantee product availability or
@@ -601,7 +601,7 @@ export default function ContactPage() {
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#707070]">
                   From independent retailers to growing
-                  store networks, VendoraHQ is developing
+                  store networks, Syncora is developing
                   practical software solutions for
                   modern business operations.
                 </p>

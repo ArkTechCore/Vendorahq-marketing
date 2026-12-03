@@ -11,37 +11,37 @@ import {
 
 const faqs = [
   {
-    question: "What is VendoraHQ?",
+    question: "What is Syncora?",
     answer:
-      "VendoraHQ is a retail technology brand developing a connected ecosystem of software products, including VendoraPOS, VendoraKiosk, and the upcoming VendoraLoyalty experience.",
+      "Syncora is a retail technology brand developing a connected ecosystem of software products, including SyncoraPOS, SyncoraKiosk, and the upcoming SyncoraLoyalty experience.",
   },
   {
-    question: "What is VendoraPOS?",
+    question: "What is SyncoraPOS?",
     answer:
-      "VendoraPOS is point-of-sale software designed for retail operations, including checkout, inventory management, sales reporting, and payment terminal integration.",
+      "SyncoraPOS is point-of-sale software designed for retail operations, including checkout, inventory management, sales reporting, and payment terminal integration.",
   },
   {
-    question: "What is VendoraKiosk?",
+    question: "What is SyncoraKiosk?",
     answer:
-      "VendoraKiosk is a self-service retail product designed to provide customers with an additional way to interact with participating stores.",
+      "SyncoraKiosk is a self-service retail product designed to provide customers with an additional way to interact with participating stores.",
   },
   {
-    question: "Is VendoraLoyalty available?",
+    question: "Is SyncoraLoyalty available?",
     answer:
-      "VendoraLoyalty is an upcoming customer-facing loyalty experience. Its features and release availability will be announced as development progresses.",
+      "SyncoraLoyalty is an upcoming customer-facing loyalty experience. Its features and release availability will be announced as development progresses.",
   },
   {
-    question: "Does VendoraPOS support card payments?",
+    question: "Does SyncoraPOS support card payments?",
     answer:
-      "VendoraPOS is being designed to integrate with third-party payment processors and provider-managed payment terminals. Supported providers and deployment availability depend on the completed integration.",
+      "SyncoraPOS is being designed to integrate with third-party payment processors and provider-managed payment terminals. Supported providers and deployment availability depend on the completed integration.",
   },
   {
-    question: "Can VendoraPOS support multiple stores?",
+    question: "Can SyncoraPOS support multiple stores?",
     answer:
-      "The VendoraPOS architecture is designed for multi-store retail operations, with role-based access and separation of merchant data.",
+      "The SyncoraPOS architecture is designed for multi-store retail operations, with role-based access and separation of merchant data.",
   },
   {
-    question: "How much does VendoraHQ cost?",
+    question: "How much does Syncora cost?",
     answer:
       "Public subscription pricing has not yet been announced. Pricing and deployment options will be provided when commercial offerings are finalized.",
   },

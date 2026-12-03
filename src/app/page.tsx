@@ -13,40 +13,40 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 
-const siteUrl = "https://vendorahq.app";
+const siteUrl = "https://syncoranyc.com";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "VendoraHQ | Retail POS & Business Software",
+    absolute: "Syncora | Retail POS & Business Software",
   },
 
   description:
-    "VendoraHQ develops connected retail technology for modern merchants. Explore VendoraPOS point-of-sale software, VendoraKiosk self-service solutions, and our vision for smarter retail operations.",
+    "Syncora develops connected retail technology for modern merchants. Explore SyncoraPOS point-of-sale software, SyncoraKiosk self-service solutions, and our vision for smarter retail operations.",
 
   alternates: {
     canonical: siteUrl,
   },
 
   openGraph: {
-    title: "VendoraHQ | Retail POS & Business Software",
+    title: "Syncora | Retail POS & Business Software",
     description:
-      "Discover VendoraHQ and its connected retail technology ecosystem, including VendoraPOS, VendoraKiosk, and future customer loyalty solutions.",
+      "Discover Syncora and its connected retail technology ecosystem, including SyncoraPOS, SyncoraKiosk, and future customer loyalty solutions.",
     url: siteUrl,
-    siteName: "VendoraHQ",
+    siteName: "Syncora",
     type: "website",
     images: [
       {
         url: "/brand/logo.jpeg",
-        alt: "VendoraHQ retail technology",
+        alt: "Syncora retail technology",
       },
     ],
   },
 
   twitter: {
     card: "summary",
-    title: "VendoraHQ | Retail Technology",
+    title: "Syncora | Retail Technology",
     description:
-      "Point-of-sale software, self-service kiosk technology, and connected retail business solutions from VendoraHQ.",
+      "Point-of-sale software, self-service kiosk technology, and connected retail business solutions from Syncora.",
     images: ["/brand/logo.jpeg"],
   },
 
@@ -82,7 +82,7 @@ export default function HomePage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-[#DDE9DF] bg-[#E7EEE8] shadow-lg">
               <Image
                 src="/images/yousuf-mohammed.jpg"
-                alt="Yousuf Mohammed, founder of VendoraHQ"
+                alt="Yousuf Mohammed, founder of Syncora"
                 fill
                 sizes="(max-width: 768px) 280px, 300px"
                 className="object-cover object-top"
@@ -111,7 +111,7 @@ export default function HomePage() {
             </p>
 
             <p className="mt-6 leading-8 text-[#65736B]">
-              VendoraHQ was founded by Yousuf Mohammed,
+              Syncora was founded by Yousuf Mohammed,
               a software developer with firsthand experience
               in retail operations. After seeing the challenges
               businesses face with disconnected tools,

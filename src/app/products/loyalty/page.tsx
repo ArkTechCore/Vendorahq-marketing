@@ -3,17 +3,17 @@ import type { Metadata } from "next";
 import ProductPage from "@/components/product-page";
 
 export const metadata: Metadata = {
-  title: "VendoraLoyalty - Customer Loyalty Software Coming Soon",
+  title: "SyncoraLoyalty - Customer Loyalty Software Coming Soon",
   description:
-    "Discover VendoraLoyalty by VendoraHQ, an upcoming customer rewards and engagement solution for retail businesses.",
+    "Discover SyncoraLoyalty by Syncora, an upcoming customer rewards and engagement solution for retail businesses.",
   alternates: {
     canonical: "/products/loyalty",
   },
   openGraph: {
-    title: "VendoraLoyalty | Coming Soon",
+    title: "SyncoraLoyalty | Coming Soon",
     description:
-      "Learn about the upcoming VendoraLoyalty customer rewards and engagement platform.",
-    url: "https://vendorahq.app/products/loyalty",
+      "Learn about the upcoming SyncoraLoyalty customer rewards and engagement platform.",
+    url: "https://syncoranyc.com/products/loyalty",
     type: "website",
   },
 };

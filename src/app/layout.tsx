@@ -9,29 +9,29 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://vendorahq.app";
+const siteUrl = "https://syncoranyc.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "VendoraHQ | Retail POS & Business Software",
-    template: "%s | VendoraHQ",
+    default: "Syncora | Retail POS & Business Software",
+    template: "%s | Syncora",
   },
 
   description:
-    "VendoraHQ develops connected retail business software, including VendoraPOS point-of-sale systems, VendoraKiosk self-service technology, and planned VendoraLoyalty solutions.",
+    "Syncora develops connected retail business software, including SyncoraPOS point-of-sale systems, SyncoraKiosk self-service technology, and planned SyncoraLoyalty solutions.",
 
-  applicationName: "VendoraHQ",
+  applicationName: "Syncora",
 
   keywords: [
-    "VendoraHQ",
-    "Vendora HQ",
-    "VendoraHQ Software",
-    "VendoraHQ Retail Technology",
-    "VendoraPOS",
-    "VendoraKiosk",
-    "VendoraLoyalty",
+    "Syncora",
+    "Syncora",
+    "Syncora Software",
+    "Syncora Retail Technology",
+    "SyncoraPOS",
+    "SyncoraKiosk",
+    "SyncoraLoyalty",
     "Retail POS Software",
     "Point of Sale Software",
     "Retail Management Software",
@@ -45,24 +45,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "VendoraHQ",
-    title: "VendoraHQ | Retail POS & Business Software",
+    siteName: "Syncora",
+    title: "Syncora | Retail POS & Business Software",
     description:
-      "Discover VendoraHQ, a retail technology venture developing VendoraPOS, VendoraKiosk, and connected business software for modern merchants.",
+      "Discover Syncora, a retail technology venture developing SyncoraPOS, SyncoraKiosk, and connected business software for modern merchants.",
     locale: "en_US",
     images: [
       {
         url: "/brand/logo.jpeg",
-        alt: "VendoraHQ official brand logo",
+        alt: "Syncora official brand logo",
       },
     ],
   },
 
   twitter: {
     card: "summary",
-    title: "VendoraHQ | Retail Technology",
+    title: "Syncora | Retail Technology",
     description:
-      "VendoraHQ develops connected retail technology, including point-of-sale software, self-service kiosks, and future loyalty solutions.",
+      "Syncora develops connected retail technology, including point-of-sale software, self-service kiosks, and future loyalty solutions.",
     images: ["/brand/logo.jpeg"],
   },
 
@@ -82,12 +82,12 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${siteUrl}/#organization`,
-  name: "VendoraHQ",
+  name: "Syncora",
   legalName: undefined,
   url: siteUrl,
   logo: `${siteUrl}/brand/logo.jpeg`,
   description:
-    "VendoraHQ is an independent retail technology venture developing connected point-of-sale, self-service kiosk, and retail business management software.",
+    "Syncora is an independent retail technology venture developing connected point-of-sale, self-service kiosk, and retail business management software.",
   knowsAbout: [
     "Retail Technology",
     "Point-of-Sale Software",
@@ -99,18 +99,18 @@ const organizationSchema = {
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "VendoraHQ Software Products",
+    name: "Syncora Software Products",
     itemListElement: [
       {
         "@type": "OfferCatalog",
-        name: "VendoraPOS",
+        name: "SyncoraPOS",
         url: `${siteUrl}/products/pos`,
         description:
           "Retail point-of-sale and store management software.",
       },
       {
         "@type": "OfferCatalog",
-        name: "VendoraKiosk",
+        name: "SyncoraKiosk",
         url: `${siteUrl}/products/kiosk`,
         description:
           "Self-service retail kiosk software.",
@@ -123,10 +123,10 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${siteUrl}/#website`,
-  name: "VendoraHQ",
+  name: "Syncora",
   url: siteUrl,
   description:
-    "Official website of VendoraHQ, an independent retail technology venture.",
+    "Official website of Syncora, an independent retail technology venture.",
   publisher: {
     "@id": `${siteUrl}/#organization`,
   },

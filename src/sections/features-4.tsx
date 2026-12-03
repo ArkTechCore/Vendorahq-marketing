@@ -15,17 +15,17 @@ import {
 
 const products = [
   {
-    name: "VendoraPOS",
+    name: "SyncoraPOS",
     description: "Point of sale",
     icon: Monitor,
   },
   {
-    name: "VendoraKiosk",
+    name: "SyncoraKiosk",
     description: "Self-service",
     icon: Touchpad,
   },
   {
-    name: "VendoraLoyalty",
+    name: "SyncoraLoyalty",
     description: "Coming soon",
     icon: Gift,
   },
@@ -35,7 +35,7 @@ export default function Features4() {
   return (
     <section className="mx-auto space-y-8 text-center lg:space-y-10">
       <SlideEffect>
-        <Badge number={4} text="THE VENDORA ECOSYSTEM" />
+        <Badge number={4} text="THE SYNCORA ECOSYSTEM" />
       </SlideEffect>
 
       <TextRevealEffect className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-3xl font-medium text-transparent md:text-5xl lg:text-header">
@@ -43,7 +43,7 @@ export default function Features4() {
       </TextRevealEffect>
 
       <SlideEffect className="mx-auto max-w-3xl text-sm lg:text-base">
-        VendoraHQ brings together retail software products
+        Syncora brings together retail software products
         under one technology ecosystem, designed to support
         modern merchants as their businesses grow.
       </SlideEffect>
@@ -55,7 +55,7 @@ export default function Features4() {
               <Layers3 size={32} />
             </div>
             <h3 className="text-2xl font-semibold text-black">
-              VendoraHQ
+              Syncora
             </h3>
             <p className="text-sm">
               Retail Technology Ecosystem

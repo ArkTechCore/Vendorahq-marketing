@@ -136,7 +136,7 @@ function PricingCard({
   product: Product;
 }) {
   const productName =
-    product === "pos" ? "VendoraPOS" : "VendoraKiosk";
+    product === "pos" ? "SyncoraPOS" : "SyncoraKiosk";
 
   const contactUrl =
     `/contact?type=sales` +
@@ -243,7 +243,7 @@ export default function Pricing() {
       <SlideEffect>
         <div className="mx-auto inline-flex items-center gap-2 rounded-full bg-[#6ECE9D]/15 px-3 py-1.5 text-[11px] font-semibold text-[#26845D]">
           <Cpu size={14} />
-          VENDORA PRICING
+          SYNCORA PRICING
         </div>
       </SlideEffect>
 
@@ -277,7 +277,7 @@ export default function Pricing() {
             }`}
           >
             <Monitor size={16} />
-            VendoraPOS
+            SyncoraPOS
           </button>
 
           <button
@@ -291,7 +291,7 @@ export default function Pricing() {
             }`}
           >
             <UtensilsCrossed size={16} />
-            VendoraKiosk
+            SyncoraKiosk
           </button>
         </div>
       </SlideEffect>
@@ -386,7 +386,7 @@ export default function Pricing() {
           href="/products/pos"
           className="inline-flex items-center gap-1 font-medium text-black transition-opacity hover:opacity-60"
         >
-          Explore VendoraPOS
+          Explore SyncoraPOS
           <ArrowRight size={14} />
         </Link>
 
@@ -394,7 +394,7 @@ export default function Pricing() {
           href="/products/kiosk"
           className="inline-flex items-center gap-1 font-medium text-black transition-opacity hover:opacity-60"
         >
-          Explore VendoraKiosk
+          Explore SyncoraKiosk
           <ArrowRight size={14} />
         </Link>
       </div>

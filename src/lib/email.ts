@@ -86,7 +86,7 @@ export async function sendContactInquiry(
   const label = getInquiryLabel(inquiry.inquiryType);
 
   const body = [
-    "NEW VENDORAHQ WEBSITE INQUIRY",
+    "NEW SYNCORA WEBSITE INQUIRY",
     "================================",
     "",
     `Inquiry Type: ${label}`,
@@ -106,7 +106,7 @@ export async function sendContactInquiry(
     "",
     `Contact Consent: ${inquiry.consent ? "Yes" : "No"}`,
     "",
-    "Submitted through VendoraHQ website.",
+    "Submitted through Syncora website.",
   ].join("\n");
 
   try {
@@ -117,7 +117,7 @@ export async function sendContactInquiry(
         name: inquiry.fullName,
         address: inquiry.email,
       },
-      subject: `[VendoraHQ] ${label} - ${inquiry.product}`,
+      subject: `[Syncora] ${label} - ${inquiry.product}`,
       text: body,
     });
 
@@ -131,7 +131,7 @@ export async function sendContactInquiry(
     return { success: true };
   } catch (error) {
     console.error(
-      "VendoraHQ inquiry delivery failed:",
+      "Syncora inquiry delivery failed:",
       error instanceof Error ? error.name : "Unknown error"
     );
 

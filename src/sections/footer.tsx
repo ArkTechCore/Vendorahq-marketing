@@ -12,17 +12,17 @@ import {
 
 const productLinks = [
   {
-    label: "VendoraPOS",
+    label: "SyncoraPOS",
     href: "/products/pos",
     icon: Monitor,
   },
   {
-    label: "VendoraKiosk",
+    label: "SyncoraKiosk",
     href: "/products/kiosk",
     icon: Touchpad,
   },
   {
-    label: "VendoraLoyalty",
+    label: "SyncoraLoyalty",
     href: "/products/loyalty",
     icon: Gift,
   },
@@ -30,8 +30,8 @@ const productLinks = [
 
 const companyLinks = [
   {
-    label: "Why VendoraHQ",
-    href: "/#why-vendora",
+    label: "Why Syncora",
+    href: "/#why-syncora",
   },
   {
     label: "Pricing",
@@ -106,12 +106,12 @@ export default function Footer() {
 
       <div className="mt-12 flex flex-col justify-between gap-4 border-t border-border pt-6 text-xs text-[#707070] sm:flex-row">
         <p>
-          {"\u00A9"} {new Date().getFullYear()} VendoraHQ.
+          {"\u00A9"} {new Date().getFullYear()} Syncora.
           All rights reserved.
         </p>
 
         <p>
-          VendoraPOS {"\u00B7"} VendoraKiosk {"\u00B7"} VendoraLoyalty
+          SyncoraPOS {"\u00B7"} SyncoraKiosk {"\u00B7"} SyncoraLoyalty
         </p>
       </div>
     </footer>
