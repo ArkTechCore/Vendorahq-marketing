@@ -3,11 +3,16 @@
 
 import Link from "next/link";
 import Logo from "@/components/logo";
+import { socialLinks } from "@/lib/social-links";
+
 import {
   Monitor,
   Touchpad,
   Gift,
   ArrowUpRight,
+  Instagram,
+  Linkedin,
+  MessageCircle,
 } from "lucide-react";
 
 const productLinks = [
@@ -47,6 +52,30 @@ const companyLinks = [
   },
 ];
 
+const socialItems = [
+  {
+    label: "Instagram",
+    href: socialLinks.instagram,
+    icon: Instagram,
+    hoverClass:
+      "hover:border-[#E1306C] hover:bg-[#E1306C] hover:text-white",
+  },
+  {
+    label: "LinkedIn",
+    href: socialLinks.linkedin,
+    icon: Linkedin,
+    hoverClass:
+      "hover:border-[#0A66C2] hover:bg-[#0A66C2] hover:text-white",
+  },
+  {
+    label: "WhatsApp",
+    href: socialLinks.whatsapp,
+    icon: MessageCircle,
+    hoverClass:
+      "hover:border-[#128C7E] hover:bg-[#128C7E] hover:text-white",
+  },
+];
+
 export default function Footer() {
   return (
     <footer className="w-full border-t border-border py-10 text-sm md:py-16">
@@ -59,6 +88,32 @@ export default function Footer() {
             point-of-sale, self-service, and customer
             engagement solutions.
           </p>
+
+          <div className="space-y-3 pt-2">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-[#707070]">
+              Connect with Syncora
+            </h3>
+
+            <div className="flex items-center gap-3">
+              {socialItems.map((social) => {
+                const Icon = social.icon;
+
+                return (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Syncora on ${social.label}`}
+                    title={social.label}
+                    className={`inline-flex h-10 w-10 items-center justify-center rounded-xl border border-black/10 bg-white text-[#707070] transition-all duration-300 hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 ${social.hoverClass}`}
+                  >
+                    <Icon size={18} />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         <div className="space-y-5">
