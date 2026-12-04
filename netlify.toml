@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "https://vendorahq.app/*"
+  to = "https://syncoranyc.com/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.vendorahq.app/*"
+  to = "https://syncoranyc.com/:splat"
+  status = 301
+  force = true
