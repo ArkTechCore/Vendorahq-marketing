@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
 import "./globals.css";
 import LenisProvider from "@/providers/lenis";
+import { socialLinks } from "@/lib/social-links";
 
 const dmSans = DM_Sans({
   variable: "--font-geist-sans",
@@ -10,45 +11,39 @@ const dmSans = DM_Sans({
 });
 
 const siteUrl = "https://syncoranyc.com";
+const companyName = "Syncora";
+const companyEmail = "yousufm@syncoranyc.com";
+
+const siteTitle =
+  "Syncora | Retail POS, Kiosk & Business Management Software";
+
+const siteDescription =
+  "Syncora develops connected retail technology for businesses across the United States, including point-of-sale software, self-service kiosks, inventory management, and upcoming customer loyalty solutions.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Syncora | Retail POS & Business Software",
+    default: siteTitle,
     template: "%s | Syncora",
   },
 
-  description:
-    "Syncora develops connected retail business software, including SyncoraPOS point-of-sale systems, SyncoraKiosk self-service technology, and planned SyncoraLoyalty solutions.",
+  description: siteDescription,
 
-  applicationName: "Syncora",
+  applicationName: companyName,
 
-  keywords: [
-    "Syncora",
-    "Syncora",
-    "Syncora Software",
-    "Syncora Retail Technology",
-    "SyncoraPOS",
-    "SyncoraKiosk",
-    "SyncoraLoyalty",
-    "Retail POS Software",
-    "Point of Sale Software",
-    "Retail Management Software",
-    "Self-Service Retail Kiosk",
-    "Retail Business Technology",
-    "Retail SaaS",
-    "Inventory Management Software",
-    "Store Management Software",
-  ],
+  authors: [{ name: companyName }],
+  creator: companyName,
+  publisher: companyName,
+
+  category: "Business Software",
 
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "Syncora",
-    title: "Syncora | Retail POS & Business Software",
-    description:
-      "Discover Syncora, a retail technology venture developing SyncoraPOS, SyncoraKiosk, and connected business software for modern merchants.",
+    siteName: companyName,
+    title: siteTitle,
+    description: siteDescription,
     locale: "en_US",
     images: [
       {
@@ -60,9 +55,8 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary",
-    title: "Syncora | Retail Technology",
-    description:
-      "Syncora develops connected retail technology, including point-of-sale software, self-service kiosks, and future loyalty solutions.",
+    title: siteTitle,
+    description: siteDescription,
     images: ["/brand/logo.jpeg"],
   },
 
@@ -74,32 +68,73 @@ export const metadata: Metadata = {
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,
+      "max-video-preview": -1,
     },
+  },
+
+  formatDetection: {
+    telephone: false,
+    address: false,
+    email: false,
   },
 };
 
 const organizationSchema = {
-  "@context": "https://schema.org",
   "@type": "Organization",
   "@id": `${siteUrl}/#organization`,
-  name: "Syncora",
-  legalName: undefined,
+
+  name: companyName,
   url: siteUrl,
   logo: `${siteUrl}/brand/logo.jpeg`,
+
   description:
-    "Syncora is an independent retail technology venture developing connected point-of-sale, self-service kiosk, and retail business management software.",
+    "Syncora is an independent retail technology venture developing connected point-of-sale, self-service kiosk, and retail business management software for businesses across the United States.",
+
+  email: companyEmail,
+
+  sameAs: [
+    socialLinks.instagram,
+    socialLinks.linkedin,
+  ],
+
+  areaServed: {
+    "@type": "Country",
+    name: "United States",
+  },
+
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: companyEmail,
+      url: `${siteUrl}/contact`,
+      areaServed: "US",
+      availableLanguage: "English",
+    },
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      url: socialLinks.whatsapp,
+      availableLanguage: "English",
+    },
+  ],
+
   knowsAbout: [
     "Retail Technology",
     "Point-of-Sale Software",
     "Retail Management",
     "Inventory Management",
     "Self-Service Kiosks",
-    "Business Software",
+    "Customer Loyalty Software",
+    "Business Management Software",
+    "Multi-Location Retail Operations",
     "Retail SaaS",
   ],
+
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Syncora Software Products",
+
     itemListElement: [
       {
         "@type": "OfferCatalog",
@@ -120,16 +155,19 @@ const organizationSchema = {
 };
 
 const websiteSchema = {
-  "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${siteUrl}/#website`,
-  name: "Syncora",
+
+  name: companyName,
   url: siteUrl,
+
   description:
     "Official website of Syncora, an independent retail technology venture.",
+
   publisher: {
     "@id": `${siteUrl}/#organization`,
   },
+
   inLanguage: "en-US",
 };
 
@@ -141,14 +179,8 @@ export default function RootLayout({
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        ...organizationSchema,
-        "@context": undefined,
-      },
-      {
-        ...websiteSchema,
-        "@context": undefined,
-      },
+      organizationSchema,
+      websiteSchema,
     ],
   };
 
