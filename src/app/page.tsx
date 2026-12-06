@@ -15,44 +15,55 @@ import type { Metadata } from "next";
 
 const siteUrl = "https://syncoranyc.com";
 
+const pageTitle =
+  "Retail POS & Self-Service Kiosk Software | Syncora";
+
+const pageDescription =
+  "Explore Syncora's retail POS software, self-service kiosks, inventory management and connected business solutions for retailers across the United States.";
+
 export const metadata: Metadata = {
   title: {
-    absolute: "Syncora | Retail POS & Business Software",
+    absolute: pageTitle,
   },
 
-  description:
-    "Syncora develops connected retail technology for modern merchants. Explore SyncoraPOS point-of-sale software, SyncoraKiosk self-service solutions, and our vision for smarter retail operations.",
+  description: pageDescription,
 
   alternates: {
-    canonical: siteUrl,
+    canonical: `${siteUrl}/`,
   },
 
   openGraph: {
-    title: "Syncora | Retail POS & Business Software",
-    description:
-      "Discover Syncora and its connected retail technology ecosystem, including SyncoraPOS, SyncoraKiosk, and future customer loyalty solutions.",
+    title: pageTitle,
+    description: pageDescription,
     url: siteUrl,
     siteName: "Syncora",
     type: "website",
+    locale: "en_US",
     images: [
       {
         url: "/brand/logo.jpeg",
-        alt: "Syncora retail technology",
+        alt: "Syncora retail POS and kiosk software",
       },
     ],
   },
 
   twitter: {
     card: "summary",
-    title: "Syncora | Retail Technology",
-    description:
-      "Point-of-sale software, self-service kiosk technology, and connected retail business solutions from Syncora.",
+    title: pageTitle,
+    description: pageDescription,
     images: ["/brand/logo.jpeg"],
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -82,7 +93,7 @@ export default function HomePage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-[#DDE9DF] bg-[#E7EEE8] shadow-lg">
               <Image
                 src="/images/yousuf-mohammed.jpg"
-                alt="Yousuf Mohammed, founder of Syncora"
+                alt="Yousuf Mohammed, founder and lead software developer of Syncora"
                 fill
                 sizes="(max-width: 768px) 280px, 300px"
                 className="object-cover object-top"
@@ -116,15 +127,37 @@ export default function HomePage() {
               in retail operations. After seeing the challenges
               businesses face with disconnected tools,
               repetitive workflows, and limited visibility,
-              he began developing technology designed
+              he began developing retail technology designed
               around real business needs.
             </p>
 
             <p className="mt-4 leading-8 text-[#65736B]">
               His vision is to build a connected retail
-              software ecosystem that makes everyday
-              operations simpler for merchants and
-              creates better experiences for customers.
+              software ecosystem for businesses across the
+              United States. Through{" "}
+              <Link
+                href="/products/pos"
+                className="font-medium text-[#26845D] hover:underline"
+              >
+                SyncoraPOS
+              </Link>
+              ,{" "}
+              <Link
+                href="/products/kiosk"
+                className="font-medium text-[#26845D] hover:underline"
+              >
+                SyncoraKiosk
+              </Link>
+              , and future{" "}
+              <Link
+                href="/products/loyalty"
+                className="font-medium text-[#26845D] hover:underline"
+              >
+                SyncoraLoyalty
+              </Link>{" "}
+              solutions, Syncora aims to simplify everyday
+              store operations and create better experiences
+              for merchants and their customers.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">

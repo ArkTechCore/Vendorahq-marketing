@@ -22,19 +22,19 @@ import Link from "next/link";
 const products = [
   {
     name: "SyncoraPOS",
-    description: "Retail point of sale",
+    description: "Retail POS & store management",
     icon: Monitor,
     href: "/products/pos",
   },
   {
     name: "SyncoraKiosk",
-    description: "Self-ordering & kitchen",
+    description: "Self-service ordering software",
     icon: ShoppingBag,
     href: "/products/kiosk",
   },
   {
     name: "SyncoraLoyalty",
-    description: "Coming soon",
+    description: "Customer loyalty — coming soon",
     icon: Gift,
     href: "/products/loyalty",
   },
@@ -60,18 +60,24 @@ export default function Hero() {
     <div className="relative z-10 space-y-12 md:space-y-16">
       <Navbar />
 
-      <section className="flex flex-col items-center gap-7 text-center md:gap-9">
+      <section
+        aria-labelledby="hero-heading"
+        className="flex flex-col items-center gap-7 text-center md:gap-9"
+      >
         <SlideEffect
           delay={0}
           className="inline-flex items-center gap-2 rounded-full border border-[#6ECE9D]/40 bg-[#6ECE9D]/10 px-4 py-2 text-xs font-medium text-[#26845D] sm:text-sm"
         >
-          <CheckCircle2 size={16} />
+          <CheckCircle2 size={16} aria-hidden="true" />
           Introducing the Syncora Ecosystem
         </SlideEffect>
 
-        <h1 className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-black md:text-6xl lg:text-7xl">
+        <h1
+          id="hero-heading"
+          className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-black md:text-6xl lg:text-7xl"
+        >
           <TextBlurEffect className="bg-gradient-to-b from-black to-black/60 bg-clip-text text-transparent">
-            Modern Retail Technology, Built for Growth.
+            Retail POS & Kiosk Software, Built for Growth.
           </TextBlurEffect>
         </h1>
 
@@ -79,40 +85,47 @@ export default function Hero() {
           delay={0}
           className="mx-auto max-w-3xl px-4 text-sm leading-relaxed text-[#707070] sm:text-base lg:text-lg"
         >
-          Discover a connected retail ecosystem featuring
-          SyncoraPOS, SyncoraKiosk, and the upcoming
-          SyncoraLoyalty experience. Explore tools designed
-          for checkout, store management, self-ordering,
-          and business operations.
+          Discover connected point-of-sale software,
+          self-service kiosks, and retail management
+          solutions designed for businesses across the
+          United States. Simplify checkout, manage store
+          operations, and build better customer experiences
+          with the Syncora ecosystem.
         </SlideEffect>
 
         <SlideEffect className="flex w-full flex-col items-center gap-6">
           <div className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
-            <Link href="#products" className="w-full sm:w-auto">
-              <Button
-                size="lg"
-                className="flex w-full items-center justify-center gap-2 sm:w-auto"
-              >
-                Explore Our Products
-                <ArrowRight size={18} />
-              </Button>
-            </Link>
+            <Button
+              asChild
+              size="lg"
+              className="flex w-full items-center justify-center gap-2 sm:w-auto"
+            >
+              <Link href="/contact?type=demo">
+                Request a Demo
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </Button>
 
-            <Link href="#features" className="w-full sm:w-auto">
-              <Button
-                size="lg"
-                variant="secondary"
-                className="w-full sm:w-auto"
-              >
-                Discover Features
-              </Button>
-            </Link>
+            <Button
+              asChild
+              size="lg"
+              variant="secondary"
+              className="w-full sm:w-auto"
+            >
+              <Link href="#products">
+                Explore Our Products
+              </Link>
+            </Button>
           </div>
 
           <div
             id="products"
             className="grid w-full max-w-3xl scroll-mt-24 grid-cols-1 gap-3 pt-4 sm:grid-cols-3"
           >
+            <h2 className="sr-only">
+              Syncora Retail Software Products
+            </h2>
+
             {products.map((product) => {
               const Icon = product.icon;
 
@@ -120,11 +133,11 @@ export default function Hero() {
                 <Link
                   key={product.name}
                   href={product.href}
-                  aria-label={`Explore ${product.name}`}
+                  aria-label={`Explore ${product.name}: ${product.description}`}
                   className="group flex items-center gap-3 rounded-2xl border border-black/10 bg-white p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#6ECE9D] hover:shadow-md"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#6ECE9D]/15 text-[#26845D]">
-                    <Icon size={21} />
+                    <Icon size={21} aria-hidden="true" />
                   </div>
 
                   <div className="min-w-0 flex-1">
@@ -139,6 +152,7 @@ export default function Hero() {
 
                   <ArrowRight
                     size={16}
+                    aria-hidden="true"
                     className="shrink-0 text-[#707070] transition-transform group-hover:translate-x-1"
                   />
                 </Link>
@@ -163,7 +177,7 @@ export default function Hero() {
                 </p>
 
                 <h2 className="mt-1 text-lg font-semibold text-black md:text-2xl">
-                  A Closer Look at SyncoraPOS
+                  Explore the SyncoraPOS Retail Management Platform
                 </h2>
               </div>
 
@@ -172,7 +186,7 @@ export default function Hero() {
                 className="inline-flex items-center gap-2 rounded-xl bg-black px-4 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-85"
               >
                 Explore Platform
-                <ArrowRight size={15} />
+                <ArrowRight size={15} aria-hidden="true" />
               </Link>
             </div>
 
@@ -191,10 +205,10 @@ export default function Hero() {
                 <div className="relative aspect-[16/10] w-full bg-white">
                   <Image
                     src="/images/products/pos/platform-dashboard.png"
-                    alt="SyncoraPOS platform command center dashboard"
+                    alt="SyncoraPOS retail management platform administration dashboard"
                     fill
                     priority
-                    sizes="(max-width: 1024px) 100vw, 650px"
+                    sizes="(max-width: 1023px) 100vw, 650px"
                     className="object-contain"
                   />
                 </div>
@@ -206,17 +220,18 @@ export default function Hero() {
                     <p className="text-sm font-semibold text-black">
                       Business Analytics
                     </p>
+
                     <p className="text-xs text-[#707070]">
-                      Reporting and operational insights
+                      Retail reporting and operational insights
                     </p>
                   </div>
 
                   <div className="relative aspect-[16/8] w-full bg-white">
                     <Image
                       src="/images/products/pos/analytics.png"
-                      alt="SyncoraPOS analytics interface"
+                      alt="SyncoraPOS business analytics and retail reporting interface"
                       fill
-                      sizes="(max-width: 1024px) 50vw, 350px"
+                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 350px"
                       className="object-contain"
                     />
                   </div>
@@ -227,17 +242,18 @@ export default function Hero() {
                     <p className="text-sm font-semibold text-black">
                       Platform Feature Control
                     </p>
+
                     <p className="text-xs text-[#707070]">
-                      Centralized module management
+                      Centralized software module management
                     </p>
                   </div>
 
                   <div className="relative aspect-[16/8] w-full bg-white">
                     <Image
                       src="/images/products/pos/feature-control.png"
-                      alt="SyncoraPOS feature control interface"
+                      alt="SyncoraPOS centralized platform feature and module management interface"
                       fill
-                      sizes="(max-width: 1024px) 50vw, 350px"
+                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 350px"
                       className="object-contain"
                     />
                   </div>
@@ -254,7 +270,11 @@ export default function Hero() {
                     key={capability.label}
                     className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-3 py-2 text-xs font-medium text-black"
                   >
-                    <Icon size={14} className="text-[#26845D]" />
+                    <Icon
+                      size={14}
+                      aria-hidden="true"
+                      className="text-[#26845D]"
+                    />
                     {capability.label}
                   </div>
                 );
