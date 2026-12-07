@@ -1,84 +1,36 @@
-
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
 
-const siteUrl = "https://syncoranyc.com";
+import { founderIdentity, getFounderProfileSchema } from "@/lib/brand-identity";
+
+const pageTitle = "Yousuf Mohammed | Founder & Software Developer of Syncora";
+const pageDescription = founderIdentity.description;
 
 export const metadata: Metadata = {
-  title: "Yousuf Mohammed | Founder & Lead Developer of Syncora",
-  description:
-    "Meet Yousuf Mohammed, founder, software architect, and lead developer of Syncora. Explore his work on SyncoraPOS, SyncoraKiosk, retail SaaS architecture, and software engineering.",
-  alternates: {
-    canonical: "/founder",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  title: { absolute: pageTitle },
+  description: pageDescription,
+  alternates: { canonical: founderIdentity.url },
+  robots: { index: true, follow: true },
   openGraph: {
-    title: "Yousuf Mohammed | Founder of Syncora",
-    description:
-      "The founder and software developer building Syncora's retail technology ecosystem, including SyncoraPOS and SyncoraKiosk.",
-    url: `${siteUrl}/founder`,
+    title: pageTitle,
+    description: pageDescription,
+    url: founderIdentity.url,
     type: "profile",
     siteName: "Syncora",
-    images: [
-      {
-        url: `${siteUrl}/images/yousuf-mohammed.jpg`,
-        width: 1050,
-        height: 1440,
-        alt: "Yousuf Mohammed, Founder of Syncora",
-      },
-    ],
+    locale: "en_US",
+    images: [{ url: founderIdentity.image, alt: "Yousuf Mohammed, founder of Syncora" }],
   },
   twitter: {
     card: "summary_large_image",
-    images: [`${siteUrl}/images/yousuf-mohammed.jpg`],
-    title: "Yousuf Mohammed | Founder of Syncora",
-    description:
-      "Software developer, technology entrepreneur, and founder of Syncora.",
+    title: pageTitle,
+    description: pageDescription,
+    images: [founderIdentity.image],
   },
 };
 
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": `${siteUrl}/founder#person`,
-  name: "Yousuf Mohammed",
-  image: `${siteUrl}/images/yousuf-mohammed.jpg`,
-  url: `${siteUrl}/founder`,
-  jobTitle: "Founder and Lead Software Developer",
-  description:
-    "Yousuf Mohammed is the founder and lead software developer of Syncora, an independent retail technology venture developing point-of-sale, self-service kiosk, and related business software.",
-  worksFor: {
-    "@type": "Organization",
-    "@id": `${siteUrl}/#organization`,
-    name: "Syncora",
-    url: siteUrl,
-  },
-  founder: {
-    "@type": "Organization",
-    "@id": `${siteUrl}/#organization`,
-    name: "Syncora",
-  },
-  knowsAbout: [
-    "Software Engineering",
-    "Full-Stack Development",
-    "Python",
-    "Django",
-    "Django REST Framework",
-    "PostgreSQL",
-    "React",
-    "REST APIs",
-    "Multi-Tenant SaaS Architecture",
-    "Retail Technology",
-    "Point-of-Sale Systems",
-    "Application Security",
-    "Payment Integration Architecture",
-  ],
-};
+const personSchema = getFounderProfileSchema();
 
 const products = [
   {
@@ -533,7 +485,7 @@ export default function FounderPage() {
                   href={product.href}
                   className="mt-9 inline-flex items-center gap-2 font-semibold text-[#26845D] hover:text-[#174D34]"
                 >
-                  Explore Product
+                  Explore {product.name}
                   <span aria-hidden="true">↗</span>
                 </Link>
               </article>
@@ -730,7 +682,7 @@ export default function FounderPage() {
               </Link>
 
               <a
-                href="https://myousufcodes.github.io/Digital-Portfolio/"
+                href={founderIdentity.portfolio}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-xl border border-[#D6E0D8] bg-white px-7 py-4 text-sm font-semibold text-[#14241D] hover:border-[#26845D]"

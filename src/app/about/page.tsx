@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
+import { getAboutPageSchema } from "@/lib/brand-identity";
 
 const siteUrl = "https://syncoranyc.com";
 
 export const metadata: Metadata = {
-  title: "About Syncora | Why We’re Building Better Retail Software",
+  title: { absolute: "About Syncora | Retail Technology & Software Development" },
   description:
     "Discover why Syncora exists: to simplify disconnected retail workflows with connected point-of-sale, self-service, and future loyalty software.",
   alternates: { canonical: `${siteUrl}/about` },
@@ -56,32 +57,9 @@ const products = [
   },
 ];
 
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": `${siteUrl}/#organization`,
-  name: "Syncora",
-  url: siteUrl,
-  description:
-    "An independent retail technology venture developing point-of-sale, self-service kiosk, and customer engagement software.",
-  founder: {
-    "@type": "Person",
-    "@id": `${siteUrl}/founder#person`,
-    name: "Yousuf Mohammed",
-    url: `${siteUrl}/founder`,
-  },
-};
 
-const aboutPageSchema = {
-  "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "@id": `${siteUrl}/about#webpage`,
-  url: `${siteUrl}/about`,
-  name: "About Syncora",
-  description: "Discover why Syncora is building connected retail technology to simplify fragmented store workflows, and meet its founder.",
-  about: { "@id": `${siteUrl}/#organization` },
-  mainEntity: { "@id": `${siteUrl}/#organization` },
-};
+
+const aboutPageSchema = getAboutPageSchema();
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
@@ -97,7 +75,7 @@ export default function AboutPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([organizationSchema, aboutPageSchema]).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(aboutPageSchema).replace(/</g, "\\u003c"),
         }}
       />
 

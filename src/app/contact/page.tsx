@@ -243,9 +243,9 @@ export default function ContactPage() {
 
           <SlideEffect>
             <h1 className="mx-auto max-w-3xl bg-gradient-to-b from-black to-black/60 bg-clip-text text-4xl font-semibold leading-tight tracking-tight text-transparent md:text-6xl">
-              Let&apos;s Build Better
+              Contact Syncora
               <br />
-              Retail Together.
+              Sales &amp; Product Demos.
             </h1>
           </SlideEffect>
 
@@ -475,8 +475,8 @@ export default function ContactPage() {
                       }
                     >
                       <option value="1">1 location</option>
-                      <option value="2-5">2–5 locations</option>
-                      <option value="6-20">6–20 locations</option>
+                      <option value="2-5">2-5 locations</option>
+                      <option value="6-20">6-20 locations</option>
                       <option value="21+">21+ locations</option>
                       <option value="Planning">
                         Planning a business

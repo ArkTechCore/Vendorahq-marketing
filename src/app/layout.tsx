@@ -4,15 +4,19 @@ import { DM_Sans } from "next/font/google";
 import "./globals.css";
 import LenisProvider from "@/providers/lenis";
 import { socialLinks } from "@/lib/social-links";
+import {
+  brandIdentity,
+  founderIdentity,
+} from "@/lib/brand-identity";
 
 const dmSans = DM_Sans({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
-const siteUrl = "https://syncoranyc.com";
-const companyName = "Syncora";
-const companyEmail = "yousufm@syncoranyc.com";
+const siteUrl = brandIdentity.url;
+const companyName = brandIdentity.name;
+const companyEmail = brandIdentity.email;
 
 const siteTitle =
   "Syncora | Retail POS, Kiosk & Business Management Software";
@@ -33,7 +37,9 @@ export const metadata: Metadata = {
   applicationName: companyName,
 
   authors: [{ name: companyName }],
+
   creator: companyName,
+
   publisher: companyName,
 
   category: "Business Software",
@@ -47,7 +53,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/brand/logo.jpeg",
+        url: brandIdentity.logo,
         alt: "Syncora official brand logo",
       },
     ],
@@ -57,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: siteTitle,
     description: siteDescription,
-    images: ["/brand/logo.jpeg"],
+    images: [brandIdentity.logo],
   },
 
   robots: {
@@ -81,16 +87,30 @@ export const metadata: Metadata = {
 
 const organizationSchema = {
   "@type": "Organization",
-  "@id": `${siteUrl}/#organization`,
+
+  "@id": brandIdentity.organizationId,
 
   name: companyName,
-  url: siteUrl,
-  logo: `${siteUrl}/brand/logo.jpeg`,
 
-  description:
-    "Syncora is an independent retail technology venture developing connected point-of-sale, self-service kiosk, and retail business management software for businesses across the United States.",
+  url: siteUrl,
+
+  logo: {
+    "@type": "ImageObject",
+    url: `${siteUrl}${brandIdentity.logo}`,
+  },
+
+  description: brandIdentity.description,
 
   email: companyEmail,
+
+  founder: {
+    "@type": "Person",
+    "@id": founderIdentity.personId,
+    name: founderIdentity.name,
+    url: founderIdentity.url,
+    image: founderIdentity.image,
+    jobTitle: founderIdentity.jobTitle,
+  },
 
   sameAs: [
     socialLinks.instagram,
@@ -131,41 +151,28 @@ const organizationSchema = {
     "Retail SaaS",
   ],
 
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Syncora Software Products",
-
-    itemListElement: [
-      {
-        "@type": "OfferCatalog",
-        name: "SyncoraPOS",
-        url: `${siteUrl}/products/pos`,
-        description:
-          "Retail point-of-sale and store management software.",
-      },
-      {
-        "@type": "OfferCatalog",
-        name: "SyncoraKiosk",
-        url: `${siteUrl}/products/kiosk`,
-        description:
-          "Self-service retail kiosk software.",
-      },
-    ],
+  subjectOf: {
+    "@type": "AboutPage",
+    "@id": `${siteUrl}/about#webpage`,
+    url: `${siteUrl}/about`,
+    name: "About Syncora",
   },
 };
 
 const websiteSchema = {
   "@type": "WebSite",
-  "@id": `${siteUrl}/#website`,
+
+  "@id": brandIdentity.websiteId,
 
   name: companyName,
+
   url: siteUrl,
 
   description:
     "Official website of Syncora, an independent retail technology venture.",
 
   publisher: {
-    "@id": `${siteUrl}/#organization`,
+    "@id": brandIdentity.organizationId,
   },
 
   inLanguage: "en-US",
@@ -199,7 +206,9 @@ export default function RootLayout({
           }}
         />
 
-        <LenisProvider>{children}</LenisProvider>
+        <LenisProvider>
+          {children}
+        </LenisProvider>
       </body>
     </html>
   );

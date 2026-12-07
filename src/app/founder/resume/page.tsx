@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navbar";
+import { getFounderResumeSchema } from "@/lib/brand-identity";
 
 const siteUrl = "https://syncoranyc.com";
 const resumeUrl = "/resumes/Yousuf_Mohammed_Founder_Resume.pdf";
 
 export const metadata: Metadata = {
-  title: "Yousuf Mohammed | Founder Resume & Experience",
+  title: { absolute: "Yousuf Mohammed | Founder Resume & Software Engineering" },
   description:
     "Explore the professional resume of Yousuf Mohammed, founder and lead software developer of Syncora. Experience in software architecture, retail technology, Django, SaaS, and product development.",
   alternates: {
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
       "Founder of Syncora, software architect, and full-stack developer building retail technology.",
     url: `${siteUrl}/founder/resume`,
     siteName: "Syncora",
-    type: "profile",
+    type: "website",
   },
 };
 
@@ -131,34 +132,7 @@ const projects = [
   },
 ];
 
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": `${siteUrl}/founder#person`,
-  name: "Yousuf Mohammed",
-  url: `${siteUrl}/founder`,
-  image: `${siteUrl}/images/yousuf-mohammed.jpg`,
-  jobTitle: "Founder and Lead Software Developer",
-  description:
-    "Founder and lead software developer of Syncora, working on retail software, backend engineering, multi-tenant SaaS architecture, and product development.",
-  worksFor: {
-    "@type": "Organization",
-    "@id": `${siteUrl}/#organization`,
-    name: "Syncora",
-  },
-  knowsAbout: [
-    "Software Engineering",
-    "Python",
-    "Django",
-    "PostgreSQL",
-    "React",
-    "Next.js",
-    "Retail Technology",
-    "SaaS Architecture",
-    "Point-of-Sale Software",
-    "Application Security",
-  ],
-};
+const personSchema = getFounderResumeSchema();
 
 function SectionTitle({
   eyebrow,
@@ -456,10 +430,7 @@ export default function FounderResumePage() {
               information systems, and software development.
             </p>
 
-            <p className="mt-5 text-sm text-[#87958B]">
-              Institution and expected graduation date to be
-              confirmed before publication.
-            </p>
+            
           </div>
         </section>
 
