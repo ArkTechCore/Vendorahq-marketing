@@ -13,6 +13,7 @@ import {
 const dmSans = DM_Sans({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const siteUrl = brandIdentity.url;
