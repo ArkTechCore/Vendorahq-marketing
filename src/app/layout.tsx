@@ -1,3 +1,4 @@
+import Script from "next/script";
 
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
@@ -209,6 +210,18 @@ export default function RootLayout({
         <LenisProvider>
           {children}
         </LenisProvider>
+              <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-Z73BBT4L57"
+          strategy="afterInteractive"
+        />
+        <Script id="syncora-google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-Z73BBT4L57');
+          `}
+        </Script>
       </body>
     </html>
   );
